@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: esp32-info-server
+    env: node
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: PORT
+        value: 3000
+      - key: NEWSAPI_KEY
+        sync: false
+      - key: CITY
+        value: Aldaia
+      - key: LAT
+        value: 39.4667
+      - key: LON
+        value: -0.4667
+      - key: UPDATE_INTERVAL
+        value: 15
